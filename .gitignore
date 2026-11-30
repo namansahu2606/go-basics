@@ -1,0 +1,9 @@
+# Compiled binaries from go build ./cmd/...
+/profile
+/temperature
+*.exe
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
