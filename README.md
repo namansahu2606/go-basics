@@ -27,6 +27,8 @@ mkdir -p cmd/profile cmd/temperature
 |---|---|---|
 | `cmd/profile` | Prints a profile sentence and the type of each value | `go run ./cmd/profile` |
 | `cmd/temperature` | Converts Celsius to Fahrenheit | `go run ./cmd/temperature 37` |
+| `cmd/fizzbuzz` | Prints 1 to 100 with Fizz, Buzz and FizzBuzz | `go run ./cmd/fizzbuzz` |
+| `cmd/safediv` | Safe division with errors, variadic `sum`, `stats` with named results, and `defer` | `go run ./cmd/safediv` |
 
 ## Check
 
